@@ -25,7 +25,7 @@ I developed a governance and risk reporting workstream for a three-system Window
 
 These are the lab management workbook's recorded results, not an independent assurance opinion. Configuration checks and functional tests are distinguished in [control assurance](CONTROL-ASSURANCE.md). The original spreadsheet and raw evidence exports are not included; screenshots document the workbook and selected technical outputs.
 
-![Executive cybersecurity risk report](evidence/G15-executive-summary.png)
+![Executive cybersecurity risk report](G15-executive-summary.png)
 
 ## Governance operating model
 
