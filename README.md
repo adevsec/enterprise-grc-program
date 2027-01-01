@@ -1,88 +1,162 @@
 # Enterprise Governance, Risk Management & Executive Reporting
 
-**Case study 04 | Enterprise Cybersecurity, Governance & AI Assurance Program**  
+**Case Study 04 | Enterprise Cybersecurity, Governance & AI Assurance Program**
+
 Alexander Amarante · Independent simulated enterprise lab · December 2026
 
-## Executive summary
+## Executive Summary
 
-I developed a governance and risk reporting workstream for a three-system Windows enterprise environment. Building on the architecture, identity and control-assurance projects, I translated infrastructure inventory, security configuration and audit evidence into a management-level view of exposure, control implementation, test coverage, accountability and remediation.
+Developed an enterprise governance and risk management workstream within a three-system Windows enterprise environment, translating technical security controls, infrastructure inventories and audit evidence into actionable management reporting.
 
-**Business objective:** enable management to understand which assets support critical business processes, which risks remain after existing controls, and where additional security expenditure may be justified.
+**Business objective:** Establish visibility into enterprise risk exposure, control effectiveness, organizational accountability and security investment priorities.
 
-### Management reporting snapshot — December 28, 2026
+## Management Reporting Snapshot
 
-| Indicator | Reported result |
+December 28, 2026
+
+| Performance Indicator | Reported Result |
 |---|---:|
-| Known in-scope systems registered and verified | 3/3 (100%) |
+| In-scope systems registered and verified | 3/3 (100%) |
 | Data assets classified | 7 |
-| Risks identified | 6 |
+| Risk scenarios assessed | 6 |
 | Security controls mapped | 12 |
 | Controls implemented | 10/12 (83.33%) |
-| Control tests completed | 10/12 (83.33%) |
+| Control testing coverage | 10/12 (83.33%) |
 | Recorded pass rate of completed tests | 10/10 (100%) |
-| High-priority remediation findings open | 2 |
+| Open high-priority remediation findings | 2 |
 | Remediation closure | 0/2 (0%) |
 
-These are the lab management workbook's recorded results, not an independent assurance opinion. Configuration checks and functional tests are distinguished in [control assurance](CONTROL-ASSURANCE.md). The original spreadsheet and raw evidence exports are not included; screenshots document the workbook and selected technical outputs.
+These metrics represent recorded results from the simulated enterprise management workbook, not an independent assurance opinion.
 
-![Executive cybersecurity risk report](G15-executive-summary.png)
+![Executive Cybersecurity Risk Report](G15-executive-summary.png)
 
-## Governance operating model
+## Governance Operating Model
 
 ```mermaid
 flowchart TD
-  A["Discover systems and business services"] --> B["Assign ownership and classify data"]
-  B --> C["Assess inherent risk"]
-  C --> D["Map risk to security controls"]
-  D --> E["Collect evidence and assess controls"]
-  E --> F["Assess residual risk"]
-  F --> G["Assign findings, owners and deadlines"]
-  G --> H["Quantify a financial risk scenario"]
-  H --> I["Report KPIs and management recommendations"]
-  I --> J["Proposed: validate remediation and refresh risk"]
+    A["Asset Discovery & Classification"] --> B["Inherent Risk Assessment"]
+    B --> C["Control Mapping & Implementation"]
+    C --> D["Control Testing & Evidence Collection"]
+    D --> E["Residual Risk Assessment"]
+    E --> F["Remediation Planning & Accountability"]
+    F --> G["Financial Risk Modeling"]
+    G --> H["Executive Reporting & Recommendations"]
+    H -.-> I["Proposed Remediation Validation & Risk Reassessment"]
 ```
 
-### 1. Asset governance and data classification
+## 1. Asset Governance & Data Classification
 
-Registered DC01 (authentication/DNS), CLIENT01 (employee productivity) and FILE01 (departmental file storage). Assigned business functions, fictional organizational owners, technical custodians and criticality. Classified seven data assets using confidentiality, integrity and availability ratings.
+Established an enterprise asset inventory covering:
 
-[Asset inventory and data classification](ASSET-GOVERNANCE.md) · [Asset inventory screenshot](evidence/G07-asset-inventory.png) · [Data register](evidence/G09-data-classification.png)
+- DC01 — Authentication and DNS
+- CLIENT01 — Employee productivity
+- FILE01 — Departmental file storage
 
-### 2. Enterprise risk assessment
+Assigned business functions, fictional organizational owners, technical custodians and asset criticality. Classified seven data assets according to confidentiality, integrity and availability requirements.
 
-Assessed six risk scenarios using a 4×4 likelihood-impact matrix. The residual assessment identifies two critical risks (domain controller outage and ransomware), two high risks (financial fraud and undetected activity), and two medium risks (account compromise and HR data exposure). All six remain open at the recorded snapshot.
+![Enterprise Asset Inventory](G07-asset-inventory.png)
 
-[Risk register and methodology](RISK-REGISTER.md) · [Residual risk screenshot](evidence/G14-residual-risk-register.png)
+**Supporting documentation:**
 
-### 3. Control assurance and audit evidence
+- [Asset Governance](ASSET-GOVERNANCE.md)
+- [Data Classification Register](G09-data-classification.png)
 
-Mapped twelve security controls to NIST SP 800-53 references, documented test procedures, and indexed ten evidence references. PowerShell exports across DC01, CLIENT01 and FILE01 support the evidence-collection process.
+## 2. Enterprise Risk Assessment
 
-![FILE01 evidence collection](evidence/G05-file01-evidence-exports.png)
+Assessed six risk scenarios using a 4×4 likelihood-impact matrix.
 
-The management workbook shows ten completed tests with recorded passes. The supplied evidence demonstrates export creation and selected configurations but does not expose all raw records or end-to-end outcomes. No claim of NIST compliance or certification is made.
+| Residual Risk Classification | Count |
+|---|---:|
+| Critical | 2 |
+| High | 2 |
+| Medium | 2 |
+| Total Open Risks | 6 |
 
-[Control assurance and evidence traceability](CONTROL-ASSURANCE.md) · [Evidence index](EVIDENCE.md)
+Risk scenarios included ransomware, domain controller outages, financial fraud, undetected activity, account compromise and unauthorized HR data exposure.
 
-### 4. Prioritized remediation and executive risk reporting
+![Residual Risk Register](G14-residual-risk-register.png)
 
-The workbook retains two high-priority gaps: backup restoration validation and centralized monitoring. Assigned role-based owners and target dates, and proposed independent validation before closure.
+**Supporting documentation:**
 
-The illustrative ransomware financial model estimates a reduction in annual loss exposure from $54,600 to $18,200 under assumed incident frequencies, with proposed annual security expenditure of $15,000 and projected net benefit of $21,400 (142.67% ROSI). These are hypothetical projections, not actual realized savings.
+- [Risk Register and Methodology](RISK-REGISTER.md)
+- [Inherent Risk Register](G10-inherent-risk-register.png)
 
-[Executive reporting, KPI definitions and financial assumptions](EXECUTIVE-REPORT.md)
+## 3. Control Assurance & Audit Evidence
 
-## Deliverables
+Mapped twelve security controls to NIST SP 800-53 references, documented testing procedures and established evidence traceability.
 
-- [Asset governance and data inventory](ASSET-GOVERNANCE.md)
-- [Risk register and scoring methodology](RISK-REGISTER.md)
-- [Control register, testing and evidence traceability](CONTROL-ASSURANCE.md)
-- [Executive report and remediation plan](EXECUTIVE-REPORT.md)
-- [Indexed screenshot evidence](EVIDENCE.md)
-- [AI-assisted methodology and limitations](AI-METHODOLOGY.md)
+- 12 security controls mapped
+- 10 controls implemented
+- 10 control tests completed
+- 10 evidence references indexed
 
-## Portfolio alignment
+![Security Control Testing Register](G12-control-testing-register.png)
 
-This project demonstrates hands-on GRC engineering, risk assessment, control mapping, audit evidence management, remediation tracking, quantitative decision support and executive communication. It is intended for cybersecurity risk management, security governance, senior GRC and security assurance roles. It is one workstream of a shared independent lab, not an engagement with an external client.
+Technical evidence was collected through PowerShell exports across DC01, CLIENT01 and FILE01.
 
-**Implementation walkthrough:** Part 3 — Governance, Risk Management & Reporting. Video link to be added once published.
+![FILE01 Evidence Collection](G05-file01-evidence-exports.png)
+
+The completed tests recorded passing results in the management workbook. Available evidence demonstrates selected configurations and evidence collection activities but does not establish independent assurance or formal NIST compliance.
+
+**Supporting documentation:**
+
+- [Control Assurance](CONTROL-ASSURANCE.md)
+- [Security Control Register](G11-control-register.png)
+- [Evidence Register](G13-evidence-register.png)
+- [Evidence Index](EVIDENCE.md)
+
+## 4. Financial Risk Modeling
+
+Developed an illustrative ransomware financial risk scenario to demonstrate how security investments can be evaluated against projected loss exposure.
+
+| Financial Risk Indicator | Estimated Value |
+|---|---:|
+| Inherent annual loss exposure | $54,600 |
+| Projected residual annual loss exposure | $18,200 |
+| Projected annual risk reduction | $36,400 |
+| Proposed annual security expenditure | $15,000 |
+| Projected net annual benefit | $21,400 |
+| Projected return on security investment | 142.67% |
+
+These figures are hypothetical estimates based on simulation assumptions and do not represent realized financial savings.
+
+## 5. Management Recommendations
+
+Identified two high-priority remediation findings:
+
+- Backup restoration validation
+- Centralized security monitoring
+
+Assigned role-based accountability and remediation target dates, with independent validation proposed before closure.
+
+![Management Recommendations](G16-management-recommendations.png)
+
+[Executive Reporting, KPI Definitions & Financial Assumptions](EXECUTIVE-REPORT.md)
+
+## Project Deliverables
+
+| Deliverable | Documentation |
+|---|---|
+| Asset governance and classification | [Asset Governance](ASSET-GOVERNANCE.md) |
+| Enterprise risk assessment | [Risk Register](RISK-REGISTER.md) |
+| Control mapping and assurance | [Control Assurance](CONTROL-ASSURANCE.md) |
+| Audit evidence and traceability | [Evidence Index](EVIDENCE.md) |
+| Executive reporting and remediation | [Executive Report](EXECUTIVE-REPORT.md) |
+| AI-assisted methodology and limitations | [AI Methodology](AI-METHODOLOGY.md) |
+
+## Portfolio Alignment
+
+This project demonstrates capabilities in:
+
+- Security Governance
+- Enterprise Risk Management
+- Security Control Assurance
+- Audit Evidence Management
+- Quantitative Risk Analysis
+- Executive Security Reporting
+
+This project is one workstream of an integrated independent enterprise simulation, not an engagement with an external client. All organizational roles and financial scenarios are simulated.
+
+The original spreadsheet and raw evidence exports are not included. Supporting screenshots document the management workbook and selected technical outputs.
+
+**Implementation Walkthrough:** Part 3 — Governance, Risk Management & Reporting. Video link to be added once published.
